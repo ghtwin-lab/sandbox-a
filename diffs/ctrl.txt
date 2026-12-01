@@ -1,4 +1,4 @@
 escapes \u0000 \u0008 \u001b \u001f \u000b
 bytes [1m and 
-version base
+version head
 after \u0000

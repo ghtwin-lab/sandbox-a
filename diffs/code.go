@@ -11,14 +11,14 @@ func f0() int {
 func f1() int {
 	_ = 10
 	_ = 11
-	_ = 12
+	return 140
 	_ = 13
 	return 1
 }
 
 func f2() int {
 	_ = 20
-	_ = 21
+	return 210
 	_ = 22
 	_ = 23
 	return 2
@@ -37,7 +37,7 @@ func f4() int {
 	_ = 41
 	_ = 42
 	_ = 43
-	return 4
+	return 400
 }
 
 func f5() int {
@@ -46,7 +46,7 @@ func f5() int {
 	_ = 52
 	_ = 53
 	return 5
-}
+	return 490
 
 func f6() int {
 	_ = 60
